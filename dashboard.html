@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard - PCCOMPONENTES</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="tablasmenu.css">
+
+
+</head>
+
+<body>
+
+
+    <header
+        style="display:flex; align-items:center; justify-content:space-between; background-color:#f36f21; padding:20px; position: sticky; top: 0; z-index: 100; width: 100%;">
+        <div style="display: flex; align-items: center; gap: 20px;">
+            <a href="index.html" style="text-decoration: none;">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PcComponentes.png"
+                    alt="Logo PCComponentes" style="height:60px;">
+            </a>
+
+            <div class="theme-switch">
+                <input type="checkbox" id="checkbox">
+                <label for="checkbox" class="label"></label>
+            </div>
+        </div>
+
+        <a href="index.html" style="text-decoration: none;">
+            <button class="button" style="cursor: pointer;">
+            </button>
+        </a>
+    </header>
+
+    <div class="container">
+
+        <div class="content-container" style="display: flex; flex-direction: column; align-items: center;">
+            <div class="welcome-box">
+                <h1>¡Bienvenid@!</h1>
+                <p>Has iniciado sesión correctamente en tu cuenta de PCCOMPONENTES.</p>
+            </div>
+            <img src="Menulogin.webp" alt="Tus pedidos"
+                style="max-width: 800px; width:100%; height:auto; margin:20px auto; display: block; border-radius: 12px; box-shadow: 0 4px 15px rgba(0,0,0,0.1);">
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Ranking</th>
+                            <th>Usuario</th>
+                            <th>Compras</th>
+                            <th>Gasto Total</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>1</td>
+                            <td>Carlos</td>
+                            <td>24</td>
+                            <td>9.250 €</td>
+                        </tr>
+                        <tr>
+                            <td>2</td>
+                            <td>Unai</td>
+                            <td>39</td>
+                            <td>8.700 €</td>
+                        </tr>
+                        <tr>
+                            <td>3</td>
+                            <td>Javi</td>
+                            <td>35</td>
+                            <td>7.763 €</td>
+                        </tr>
+                        <tr>
+                            <td>4</td>
+                            <td>Alvaro</td>
+                            <td>34</td>
+                            <td>4.899 €</td>
+                        </tr>
+                        <tr>
+                            <td>5</td>
+                            <td>Marionela</td>
+                            <td>12</td>
+                            <td>198 €</td>
+
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+        </div>
+        <script src="script.js"></script>
+
+    </div>
+</body>
+
+</html>

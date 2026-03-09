@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro - PCCOMPONENTES</title>
+    <link rel="stylesheet" href="global.css">
+    <link rel="stylesheet" href="registro.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+    <header style="display:flex; align-items:center; justify-content:space-between; background-color:#f36f21; padding:20px; position: sticky; top: 0; z-index: 100; width:100%; box-sizing: border-box;">
+        
+        <div style="display: flex; align-items: center; gap: 20px;">
+            <a href="index.html" style="text-decoration: none;">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/e/e0/PcComponentes.png" alt="Logo PCComponentes" style="height:60px;">
+            </a>
+
+            <div class="theme-switch">
+                <input type="checkbox" id="checkbox">
+                <label for="checkbox" class="label"></label>
+            </div>
+        </div>
+
+        <a href="index.html" style="text-decoration: none;">
+            <button class="button" style="cursor: pointer;">Inicio</button>
+        </a>
+    </header>
+
+    <div style="display: flex; justify-content: center; align-items: center; min-height: 80vh; padding: 20px;">
+        
+        <form class="form">
+            <p class="title">Registro</p>
+            <p class="message">Crea una cuenta para continuar</p>
+            
+            <div class="flex">
+                <label>
+                    <input required="" placeholder="" type="text" class="input">
+                    <span>Nombre</span>
+                </label>
+
+                <label>
+                    <input required="" placeholder="" type="text" class="input">
+                    <span>Apellido</span>
+                </label>
+            </div>
+
+            <label>
+                <input required="" placeholder="" type="email" class="input">
+                <span>Email</span>
+            </label>
+
+            <label>
+                <input required="" placeholder="" type="password" class="input">
+                <span>Contraseña</span>
+            </label>
+            
+            <label>
+                <input required="" placeholder="" type="password" class="input">
+                <span>Confirmar contraseña</span>
+            </label>
+            
+            <button class="submit">CONFIRMAR</button>
+        </form>
+
+    </div>
+
+</body>
+</html>

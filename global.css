@@ -1,0 +1,171 @@
+* {
+    box-sizing: border-box;
+}
+
+/* Modo claro */
+body {
+    background-image: url(fondo_claro.jpg);
+    align-items: center;
+    font-family: Arial, sans-serif;
+    padding: 0;
+    margin: 0;
+    transition: background-color 0.3s, color 0.3s;
+}
+
+/* Modo oscuro */
+body.dark {
+    background-image: url(fondo_oscuro.jpg);
+}
+
+.welcome-box {
+    background: rgba(255, 255, 255, 0.9);
+    border: 2px solid #f36f21;
+    border-radius: 12px;
+    padding: 20px;
+    margin: 20px 0;
+    text-align: center;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+body.dark .welcome-box {
+    background: rgba(40, 40, 40, 0.9);
+    border-color: #ff5e00;
+    color: white;
+}
+
+img {
+    display: inline;
+}
+
+video {
+    max-width: 100%;
+}
+
+/* Centrar Contenido */
+.container {
+    max-width: 1000px;
+    margin: auto;
+    padding: 20px;
+}
+
+header {
+    background-color: #ff5e00;
+    padding: 20px;
+
+}
+
+footer {
+    background-color: #ff5f03;
+    color: white;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+/* Botones */
+button {
+
+    font-size: 16px;
+
+}
+
+/* Botón inicio de sesion */
+.login-btn {
+    margin-left: auto;
+    background: #ffffff;
+    color: #000000;
+    border: 2px solid #070707;
+    padding: 8px 14px;
+    font-weight: 600;
+    border-radius: 6px;
+    cursor: pointer;
+    height: 40px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    margin-right: 12px;
+}
+
+.login-btn:hover {
+    opacity: 0.95;
+}
+
+/* Botón con degradado */
+.button {
+    width: fit-content;
+    display: flex;
+    padding: 1.2em 1rem;
+    cursor: pointer;
+    gap: 0.4rem;
+    font-weight: bold;
+    border-radius: 30px;
+    text-shadow: 2px 2px 3px rgb(136 0 136 / 50%);
+    background: linear-gradient(15deg, #880088, #aa2068, #cc3f47, #de6f3d, #f09f33, #de6f3d, #cc3f47, #aa2068, #880088) no-repeat;
+    background-size: 300%;
+    color: #fff;
+    border: none;
+    background-position: left center;
+    box-shadow: 0 30px 10px -20px rgba(0, 0, 0, .2);
+}
+
+.button:hover {
+    background-size: 320%;
+    background-position: right center;
+}
+
+.button:hover svg {
+    fill: #fff;
+}
+
+.button svg {
+    width: 23px;
+    fill: #f09f33;
+    transition: .3s ease;
+}
+
+/* Interruptor modo claro y oscuro */
+.theme-switch {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.label {
+    height: 34px;
+    width: 70px;
+    background-color: #ffffff;
+    border-radius: 15px;
+    box-shadow: inset 0 0 5px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    cursor: pointer;
+    position: relative;
+    transition: background-color 0.4s;
+}
+
+#checkbox {
+    display: none;
+}
+
+/* Movimiento interruptor */
+#checkbox:checked+.label::before {
+    left: 40px;
+}
+
+#checkbox:checked+.label {
+    background-color: #333;
+}
+
+/* Interruptor movil */
+.label::before {
+    position: absolute;
+    content: "";
+    height: 24px;
+    width: 24px;
+    border-radius: 50%;
+    background-color: #000000;
+    background-image: linear-gradient(130deg, #757272 10%, #ffffff 11%, #726f6f 62%);
+    left: 10px;
+    box-shadow: 0 2px 1px rgba(0, 0, 0, 0.3), 10px 10px 10px rgba(0, 0, 0, 0.3);
+    transition: 0.4s;
+}
